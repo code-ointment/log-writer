@@ -18,3 +18,6 @@ clean:
 
 realclean: clean
 	go clean -modcache -cache
+
+check:
+	govulncheck ./...
